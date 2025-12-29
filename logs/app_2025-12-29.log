@@ -1,0 +1,79 @@
+2025-12-29 11:41:54,269 - INFO - Rendering home page
+2025-12-29 11:48:14,059 - INFO - Received form submission
+2025-12-29 11:48:37,383 - INFO - Received form submission
+2025-12-29 11:48:37,383 - INFO - Input values: R&D Spend=90000, Administration=3000, Marketing Spend=5000, State=New York
+2025-12-29 11:48:37,384 - INFO - Selected model: Linear Regression
+2025-12-29 11:48:37,384 - INFO - Input validation successful
+2025-12-29 11:48:39,101 - INFO - Making prediction
+2025-12-29 11:48:39,104 - INFO - Prediction: [122716.53806986]
+2025-12-29 11:49:03,261 - INFO - Received form submission
+2025-12-29 11:49:03,261 - INFO - Input values: R&D Spend=90000, Administration=3000, Marketing Spend=5000, State=New York
+2025-12-29 11:49:03,261 - INFO - Selected model: Linear Regression
+2025-12-29 11:49:03,261 - INFO - Input validation successful
+2025-12-29 11:49:03,378 - INFO - Making prediction
+2025-12-29 11:49:03,379 - INFO - Prediction: [122716.53806986]
+2025-12-29 11:52:04,613 - INFO - Received form submission
+2025-12-29 11:52:04,613 - INFO - Input values: R&D Spend=, Administration=, Marketing Spend=, State=New York
+2025-12-29 11:52:04,613 - INFO - Selected model: Linear Regression
+2025-12-29 11:52:04,613 - ERROR - Invalid input values
+2025-12-29 11:57:45,428 - INFO - Received form submission
+2025-12-29 11:57:45,429 - INFO - Input values: R&D Spend=, Administration=, Marketing Spend=, State=New York
+2025-12-29 11:57:45,429 - INFO - Selected model: Linear Regression
+2025-12-29 11:57:45,429 - ERROR - Invalid input values
+2025-12-29 11:57:54,469 - INFO - Received form submission
+2025-12-29 11:57:54,469 - INFO - Input values: R&D Spend=90000, Administration=, Marketing Spend=, State=New York
+2025-12-29 11:57:54,469 - INFO - Selected model: Linear Regression
+2025-12-29 11:57:54,469 - ERROR - Invalid input values
+2025-12-29 12:00:36,244 - INFO - Received form submission
+2025-12-29 12:00:36,244 - INFO - Input values: R&D Spend=-39339, Administration=3933, Marketing Spend=29393, State=New York
+2025-12-29 12:00:36,245 - INFO - Selected model: Linear Regression
+2025-12-29 12:00:36,245 - ERROR - Validation failed. Errors: ['R&D Spend must be a non-negative number']
+2025-12-29 12:12:01,041 - INFO - Received form submission
+2025-12-29 12:12:01,044 - INFO - Input values: R&D Spend=-39339, Administration=3933, Marketing Spend=29393, State=New York
+2025-12-29 12:12:01,044 - INFO - Selected model: Linear Regression
+2025-12-29 12:12:01,044 - ERROR - Validation failed. Errors: ['R&D Spend must be a non-negative number']
+2025-12-29 12:12:07,930 - INFO - Received form submission
+2025-12-29 12:12:07,931 - INFO - Input values: R&D Spend=-39339, Administration=3933, Marketing Spend=29393, State=New York
+2025-12-29 12:12:07,931 - INFO - Selected model: Linear Regression
+2025-12-29 12:12:07,931 - ERROR - Validation failed. Errors: ['R&D Spend must be a non-negative number']
+2025-12-29 12:12:18,946 - INFO - Rendering home page
+2025-12-29 12:12:22,920 - INFO - Received form submission
+2025-12-29 12:12:22,921 - INFO - Input values: R&D Spend=, Administration=, Marketing Spend=, State=New York
+2025-12-29 12:12:22,921 - INFO - Selected model: Linear Regression
+2025-12-29 12:12:22,921 - ERROR - Invalid input values
+2025-12-29 12:12:32,866 - INFO - Received form submission
+2025-12-29 12:12:32,866 - INFO - Input values: R&D Spend=44000, Administration=, Marketing Spend=, State=New York
+2025-12-29 12:12:32,866 - INFO - Selected model: Linear Regression
+2025-12-29 12:12:32,867 - ERROR - Invalid input values
+2025-12-29 12:28:55,476 - INFO - Received form submission
+2025-12-29 12:28:55,477 - INFO - Input values: R&D Spend=, Administration=5345, Marketing Spend=345, State=New York
+2025-12-29 12:28:55,477 - INFO - Selected model: Linear Regression
+2025-12-29 12:28:55,477 - ERROR - Invalid input values
+2025-12-29 12:30:32,823 - INFO - Received form submission
+2025-12-29 12:30:32,825 - INFO - Input values: R&D Spend=44000, Administration=, Marketing Spend=, State=New York
+2025-12-29 12:30:32,825 - INFO - Selected model: Linear Regression
+2025-12-29 12:30:57,844 - INFO - Rendering home page
+2025-12-29 12:31:02,229 - INFO - Rendering home page
+2025-12-29 12:31:10,333 - INFO - Received form submission
+2025-12-29 12:31:10,333 - INFO - Input values: R&D Spend=, Administration=43242, Marketing Spend=3423432, State=New York
+2025-12-29 12:31:10,333 - INFO - Selected model: Linear Regression
+2025-12-29 12:31:50,177 - INFO - Rendering home page
+2025-12-29 12:31:58,832 - INFO - Received form submission
+2025-12-29 12:31:58,834 - INFO - Input values: R&D Spend=34455, Administration=, Marketing Spend=45543, State=New York
+2025-12-29 12:31:58,834 - INFO - Selected model: Linear Regression
+2025-12-29 12:31:58,834 - ERROR - Invalid input values
+2025-12-29 12:32:33,316 - INFO - Received form submission
+2025-12-29 12:32:33,318 - INFO - Input values: R&D Spend=34455, Administration=, Marketing Spend=45543, State=New York
+2025-12-29 12:32:33,318 - INFO - Selected model: Linear Regression
+2025-12-29 12:32:33,318 - ERROR - Invalid input values
+2025-12-29 12:32:36,553 - INFO - Rendering home page
+2025-12-29 12:32:39,297 - INFO - Rendering home page
+2025-12-29 12:32:39,520 - INFO - Rendering home page
+2025-12-29 12:32:47,086 - INFO - Received form submission
+2025-12-29 12:32:47,086 - INFO - Input values: R&D Spend=, Administration=243423, Marketing Spend=2344, State=New York
+2025-12-29 12:32:47,087 - INFO - Selected model: Linear Regression
+2025-12-29 12:32:47,087 - ERROR - Invalid input values
+2025-12-29 12:34:44,967 - INFO - Received form submission
+2025-12-29 12:34:44,969 - INFO - Input values: R&D Spend=-3393, Administration=234234, Marketing Spend=234234324, State=New York
+2025-12-29 12:34:44,969 - INFO - Selected model: Linear Regression
+2025-12-29 12:34:44,969 - ERROR - Validation failed. Errors: ['R&D Spend must be a non-negative number']

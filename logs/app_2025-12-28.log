@@ -1,0 +1,132 @@
+2025-12-28 03:36:44,932 - INFO - Rendering home page
+2025-12-28 03:38:09,819 - INFO - Received form submission
+2025-12-28 03:38:09,821 - INFO - Input values: R&D Spend=5000, Administration=600000, Marketing Spend=4000, State=New York
+2025-12-28 03:38:09,821 - INFO - Selected model: Linear Regression
+2025-12-28 03:38:09,821 - INFO - Input validation successful
+2025-12-28 03:40:49,682 - INFO - Received form submission
+2025-12-28 03:40:49,683 - INFO - Input values: R&D Spend=5000, Administration=600000, Marketing Spend=4000, State=New York
+2025-12-28 03:40:49,683 - INFO - Selected model: Linear Regression
+2025-12-28 03:40:49,684 - INFO - Input validation successful
+2025-12-28 03:40:53,123 - INFO - Received form submission
+2025-12-28 03:40:53,123 - INFO - Input values: R&D Spend=5000, Administration=600000, Marketing Spend=4000, State=New York
+2025-12-28 03:40:53,123 - INFO - Selected model: Linear Regression
+2025-12-28 03:40:53,123 - INFO - Input validation successful
+2025-12-28 03:51:09,919 - INFO - Received form submission
+2025-12-28 03:51:09,920 - INFO - Input values: R&D Spend=5000, Administration=600000, Marketing Spend=4000, State=New York
+2025-12-28 03:51:09,920 - INFO - Selected model: Linear Regression
+2025-12-28 03:51:09,920 - INFO - Input validation successful
+2025-12-28 03:51:50,779 - INFO - Rendering home page
+2025-12-28 03:52:04,765 - INFO - Received form submission
+2025-12-28 03:52:04,765 - INFO - Input values: R&D Spend=4000, Administration=600000, Marketing Spend=3000, State=New York
+2025-12-28 03:52:04,765 - INFO - Selected model: Linear Regression
+2025-12-28 03:52:04,765 - INFO - Input validation successful
+2025-12-28 03:53:00,294 - INFO - Received form submission
+2025-12-28 03:53:00,296 - INFO - Input values: R&D Spend=4000, Administration=600000, Marketing Spend=3000, State=New York
+2025-12-28 03:53:00,296 - INFO - Selected model: Linear Regression
+2025-12-28 03:53:00,296 - INFO - Input validation successful
+2025-12-28 03:57:46,278 - INFO - Received form submission
+2025-12-28 03:57:46,279 - INFO - Input values: R&D Spend=4000, Administration=600000, Marketing Spend=3000, State=New York
+2025-12-28 03:57:46,279 - INFO - Selected model: Linear Regression
+2025-12-28 03:57:46,279 - INFO - Input validation successful
+2025-12-28 03:57:47,139 - INFO - Making prediction
+2025-12-28 03:57:47,141 - INFO - Prediction: [37351.71706821]
+2025-12-28 03:59:05,003 - INFO - Received form submission
+2025-12-28 03:59:05,003 - INFO - Input values: R&D Spend=4000, Administration=600000, Marketing Spend=3000, State=New York
+2025-12-28 03:59:05,004 - INFO - Selected model: Linear Regression
+2025-12-28 03:59:05,004 - INFO - Input validation successful
+2025-12-28 03:59:05,161 - INFO - Making prediction
+2025-12-28 03:59:05,163 - INFO - Prediction: [37351.71706821]
+2025-12-28 03:59:07,597 - INFO - Rendering home page
+2025-12-28 03:59:08,990 - INFO - Received form submission
+2025-12-28 03:59:08,991 - INFO - Input values: R&D Spend=4000, Administration=600000, Marketing Spend=3000, State=New York
+2025-12-28 03:59:08,991 - INFO - Selected model: Linear Regression
+2025-12-28 03:59:08,992 - INFO - Input validation successful
+2025-12-28 03:59:09,165 - INFO - Making prediction
+2025-12-28 03:59:09,167 - INFO - Prediction: [37351.71706821]
+2025-12-28 03:59:20,340 - INFO - Received form submission
+2025-12-28 03:59:20,340 - INFO - Input values: R&D Spend=4000, Administration=600000, Marketing Spend=3000, State=New York
+2025-12-28 03:59:20,340 - INFO - Selected model: Linear Regression
+2025-12-28 03:59:20,341 - INFO - Input validation successful
+2025-12-28 03:59:20,462 - INFO - Making prediction
+2025-12-28 03:59:20,464 - INFO - Prediction: [37351.71706821]
+2025-12-28 03:59:32,447 - INFO - Received form submission
+2025-12-28 03:59:32,447 - INFO - Input values: R&D Spend=4000, Administration=600000, Marketing Spend=3000, State=New York
+2025-12-28 03:59:32,447 - INFO - Selected model: Linear Regression
+2025-12-28 03:59:32,447 - INFO - Input validation successful
+2025-12-28 03:59:32,591 - INFO - Making prediction
+2025-12-28 03:59:32,592 - INFO - Prediction: [37351.71706821]
+2025-12-28 04:01:22,801 - INFO - Rendering home page
+2025-12-28 04:01:24,103 - INFO - Received form submission
+2025-12-28 04:01:24,104 - INFO - Input values: R&D Spend=4000, Administration=600000, Marketing Spend=3000, State=New York
+2025-12-28 04:01:24,104 - INFO - Selected model: Linear Regression
+2025-12-28 04:01:24,104 - INFO - Input validation successful
+2025-12-28 04:01:24,257 - INFO - Making prediction
+2025-12-28 04:01:24,259 - INFO - Prediction: [37351.71706821]
+2025-12-28 04:04:26,364 - INFO - Received form submission
+2025-12-28 04:04:26,364 - INFO - Input values: R&D Spend=4000, Administration=600000, Marketing Spend=3000, State=New York
+2025-12-28 04:04:26,364 - INFO - Selected model: Linear Regression
+2025-12-28 04:04:26,364 - INFO - Input validation successful
+2025-12-28 04:04:26,515 - INFO - Making prediction
+2025-12-28 04:04:26,517 - INFO - Prediction: [37351.71706821]
+2025-12-28 04:04:40,232 - INFO - Rendering home page
+2025-12-28 04:04:57,021 - INFO - Rendering home page
+2025-12-28 04:05:17,335 - INFO - Rendering home page
+2025-12-28 04:05:17,556 - INFO - Rendering home page
+2025-12-28 04:05:21,547 - INFO - Received form submission
+2025-12-28 04:05:39,670 - INFO - Rendering home page
+2025-12-28 04:06:42,425 - INFO - Received form submission
+2025-12-28 04:06:42,425 - INFO - Input values: R&D Spend=40000, Administration=500000, Marketing Spend=3000, State=New York
+2025-12-28 04:06:42,425 - INFO - Selected model: Linear Regression
+2025-12-28 04:06:42,425 - INFO - Input validation successful
+2025-12-28 04:06:42,545 - INFO - Making prediction
+2025-12-28 04:06:42,547 - INFO - Prediction: [69041.65058364]
+2025-12-28 04:09:10,654 - INFO - Rendering home page
+2025-12-28 04:09:11,978 - INFO - Received form submission
+2025-12-28 04:09:11,978 - INFO - Input values: R&D Spend=40000, Administration=500000, Marketing Spend=3000, State=New York
+2025-12-28 04:09:11,978 - INFO - Selected model: Linear Regression
+2025-12-28 04:09:11,978 - INFO - Input validation successful
+2025-12-28 04:09:12,140 - INFO - Making prediction
+2025-12-28 04:09:12,142 - INFO - Prediction: [69041.65058364]
+2025-12-28 04:12:54,250 - INFO - Rendering home page
+2025-12-28 04:12:55,476 - INFO - Received form submission
+2025-12-28 04:12:55,476 - INFO - Input values: R&D Spend=40000, Administration=500000, Marketing Spend=3000, State=New York
+2025-12-28 04:12:55,476 - INFO - Selected model: Linear Regression
+2025-12-28 04:12:55,476 - INFO - Input validation successful
+2025-12-28 04:12:55,660 - INFO - Making prediction
+2025-12-28 04:12:55,662 - INFO - Prediction: [69041.65058364]
+2025-12-28 04:19:29,123 - INFO - Received form submission
+2025-12-28 04:19:29,123 - INFO - Input values: R&D Spend=40000, Administration=500000, Marketing Spend=3000, State=New York
+2025-12-28 04:19:29,123 - INFO - Selected model: Linear Regression
+2025-12-28 04:19:29,123 - INFO - Input validation successful
+2025-12-28 04:19:29,268 - INFO - Making prediction
+2025-12-28 04:19:29,269 - INFO - Prediction: [69041.65058364]
+2025-12-28 04:19:51,726 - INFO - Received form submission
+2025-12-28 04:19:51,727 - INFO - Input values: R&D Spend=40000, Administration=500000, Marketing Spend=3000, State=New York
+2025-12-28 04:19:51,727 - INFO - Selected model: Linear Regression
+2025-12-28 04:19:51,727 - INFO - Input validation successful
+2025-12-28 04:19:51,841 - INFO - Making prediction
+2025-12-28 04:19:51,842 - INFO - Prediction: [69041.65058364]
+2025-12-28 04:31:20,246 - INFO - Received form submission
+2025-12-28 04:31:20,246 - INFO - Input values: R&D Spend=40000, Administration=500000, Marketing Spend=3000, State=New York
+2025-12-28 04:31:20,246 - INFO - Selected model: Linear Regression
+2025-12-28 04:31:20,246 - INFO - Input validation successful
+2025-12-28 04:31:20,387 - INFO - Making prediction
+2025-12-28 04:31:20,389 - INFO - Prediction: [69041.65058364]
+2025-12-28 04:32:59,239 - INFO - Received form submission
+2025-12-28 04:32:59,239 - INFO - Input values: R&D Spend= 50000, Administration=600000, Marketing Spend=5000, State=Florida
+2025-12-28 04:32:59,239 - INFO - Selected model: Linear Regression
+2025-12-28 04:32:59,240 - INFO - Input validation successful
+2025-12-28 04:32:59,359 - INFO - Making prediction
+2025-12-28 04:32:59,361 - INFO - Prediction: [74471.11750047]
+2025-12-28 04:33:10,535 - INFO - Received form submission
+2025-12-28 04:33:10,535 - INFO - Input values: R&D Spend= 5000, Administration=600000, Marketing Spend=5000, State=Florida
+2025-12-28 04:33:10,535 - INFO - Selected model: Linear Regression
+2025-12-28 04:33:10,535 - INFO - Input validation successful
+2025-12-28 04:33:10,672 - INFO - Making prediction
+2025-12-28 04:33:10,673 - INFO - Prediction: [38211.93208257]
+2025-12-28 04:33:45,459 - INFO - Received form submission
+2025-12-28 04:33:45,459 - INFO - Input values: R&D Spend= 5000, Administration=600000, Marketing Spend=5000, State=Florida
+2025-12-28 04:33:45,459 - INFO - Selected model: Linear Regression
+2025-12-28 04:33:45,460 - INFO - Input validation successful
+2025-12-28 04:33:45,575 - INFO - Making prediction
+2025-12-28 04:33:45,576 - INFO - Prediction: [38211.93208257]
