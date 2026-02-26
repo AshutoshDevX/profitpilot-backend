@@ -24,7 +24,17 @@ def create_app():
     app = Flask(__name__)
     app.config.from_object(Config)
 
-    CORS(app)
+    CORS(
+        app,
+        resources={r"/api/*": {
+            "origins": [
+                "http://localhost:5173",   # Vite dev
+                "http://localhost:3000",   # CRA dev
+                "https://profitpilot-frontend.onrender.com"
+            ]
+        }},
+        supports_credentials=True
+    )
     db.init_app(app)
     jwt.init_app(app)
 
