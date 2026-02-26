@@ -1,7 +1,7 @@
-🚀 **ProGains: Profit Prediction** 📊 <br>
+🚀 **ProfitPilot: Profit Prediction** 📊 <br>
 
 **Introduction** <br>
-ProGains is a web-based application that predicts the profits of startups by utilizing machine learning models trained on historical startup data. 💼 <br>
+ProfitPilot is a web-based application that predicts the profits of startups by utilizing machine learning models trained on historical startup data. 💼 <br>
 
 **Technologies Used** <br>
 
@@ -13,15 +13,15 @@ ProGains is a web-based application that predicts the profits of startups by uti
 
 4. **scikit-learn**: scikit-learn 🧠 is a popular machine learning library for Python. It provides a wide range of algorithms and tools for tasks such as classification, regression, clustering, and dimensionality reduction. <br>
 
-5. **Linear Regression**: Linear regression ➖➗ is a statistical method used for modeling the relationship between a dependent variable and one or more independent variables. In the context of ProGains, linear regression models are utilized to predict startup profits based on various input features. <br>
+5. **Linear Regression**: Linear regression ➖➗ is a statistical method used for modeling the relationship between a dependent variable and one or more independent variables. In the context of ProfitPilot, linear regression models are utilized to predict startup profits based on various input features. <br>
 
-6. **matplotlib**: matplotlib 📊 is a plotting library for Python, used for creating static, interactive, and animated visualizations. It is employed in ProGains for visualizing data and model results. <br>
+6. **matplotlib**: matplotlib 📊 is a plotting library for Python, used for creating static, interactive, and animated visualizations. It is employed in ProfitPilot for visualizing data and model results. <br>
 
-7. **IO**: Input/output (IO) 📥📤 operations are essential for reading and writing data to files or streams. In ProGains, IO operations are employed for handling data input and output, such as reading startup data and saving model predictions. <br>
+7. **IO**: Input/output (IO) 📥📤 operations are essential for reading and writing data to files or streams. In ProfitPilot, IO operations are employed for handling data input and output, such as reading startup data and saving model predictions. <br>
 
-8. **base64**: Base64 🆎 is a binary-to-text encoding scheme that converts binary data into ASCII characters. It is utilized in ProGains for encoding and decoding data, such as converting images into a format suitable for web display. <br>
+8. **base64**: Base64 🆎 is a binary-to-text encoding scheme that converts binary data into ASCII characters. It is utilized in ProfitPilot for encoding and decoding data, such as converting images into a format suitable for web display. <br>
 
-9. **logger**: Logging 📝 is the process of recording events and messages during the execution of a program. The logger module in Python is used in ProGains for tracking and debugging purposes, helping developers identify and troubleshoot issues. <br>
+9. **logger**: Logging 📝 is the process of recording events and messages during the execution of a program. The logger module in Python is used in ProfitPilot for tracking and debugging purposes, helping developers identify and troubleshoot issues. <br>
 
 **Methodology** <br>
 
@@ -38,15 +38,15 @@ ProGains is a web-based application that predicts the profits of startups by uti
 6. **Deployment**: The web application is deployed on a server to make it accessible to users over the internet. Deployment considerations include scalability, security, and performance optimization. <br>
 
 **Conclusion** <br>
-ProGains is a promising project that leverages machine learning and web development technologies to provide profit predictions for startups. By combining data analysis, modeling, and web application development, ProGains offers a valuable tool for entrepreneurs and investors seeking insights into the potential profitability of startups. With further refinement and expansion, ProGains has the potential to become a valuable resource in the startup ecosystem. 🌟 <br>
+ProfitPilot is a promising project that leverages machine learning and web development technologies to provide profit predictions for startups. By combining data analysis, modeling, and web application development, ProfitPilot offers a valuable tool for entrepreneurs and investors seeking insights into the potential profitability of startups. With further refinement and expansion, ProfitPilot has the potential to become a valuable resource in the startup ecosystem. 🌟 <br>
 
 
 
-**How to Use ProGains** <br>
+**How to Use ProfitPilot** <br>
 1. **Clone the Repository**: 
-   - Clone the ProGains repository from GitHub to your local machine using the following command: <br>
+   - Clone the ProfitPilot repository from GitHub to your local machine using the following command: <br>
      ```
-     git clone https://github.com/codeasarjun/ProGains.git
+     git clone https://github.com/codeasarjun/ProfitPilot.git
      ```
 
 
@@ -57,13 +57,13 @@ ProGains is a promising project that leverages machine learning and web developm
      ```
 
 3. **Run the Application**:
-   - Execute the following command to start the ProGains web application: <br>
+   - Execute the following command to start the ProfitPilot web application: <br>
      ```
      python app.py
      ```
 
 4. **Access the Web Application**:
-   - Open your web browser and go to `http://127.0.0.1:5000/` to access the ProGains web interface.
+   - Open your web browser and go to `http://127.0.0.1:5000/` to access the ProfitPilot web interface.
 
 5. **Select Model**:
    - Choose the desired machine learning model from the radio button on the UI. **(Highlighted)**
@@ -83,7 +83,7 @@ ProGains is a promising project that leverages machine learning and web developm
    - 
 **Sample Ouptput** <br> 
 
-<img src='https://github.com/codeasarjun/ProGains/blob/main/img/input.png'>
+<img src='https://github.com/codeasarjun/ProfitPilot/blob/main/img/input.png'>
 <hr>
-<img src='https://github.com/codeasarjun/ProGains/blob/main/img/result.png'>
+<img src='https://github.com/codeasarjun/ProfitPilot/blob/main/img/result.png'>
 <hr>
