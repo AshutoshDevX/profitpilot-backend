@@ -1,5 +1,4 @@
 *.docx
 **/__pycache__/
 *.ipynb
-*.pkl
 *.env
