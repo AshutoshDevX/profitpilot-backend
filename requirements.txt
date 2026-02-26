@@ -1,4 +1,11 @@
-Flask
-pandas
+flask
+flask-cors
+flask-jwt-extended
+flask-sqlalchemy
+flask-bcrypt
+python-dotenv
+psycopg2-binary
 scikit-learn
+xgboost
+pandas
 matplotlib
